@@ -5,7 +5,7 @@
 ## 参数说明
 
 - **默认标题**：`'新版谷歌浏览器-' + '-' + DateTimeToStr(DateTime) + '-' + '%pagetitle%'`
-- **URL**：`'http://www.baidu.com/' + 'PageNumber=1&UserId=' + UserId + '&UserToken=' + UserToken`
+- **URL**：`'http://www.baidu.com/?w=' + 'PageNumber=1&UserId=' + UserId + '&UserToken=' + UserToken`
 - **打开目标页**：三项可选（EOS浏览器、操作系统浏览器、内嵌谷歌浏览器（新版158.0.7））
 - **窗口打开位置**：主界面标签页 / 独立弹出窗口，两项可选
 - **显示地址栏**：是否显示网址地址栏，输入网址后回车可打开地址页面
